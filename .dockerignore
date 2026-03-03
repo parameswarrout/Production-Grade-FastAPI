@@ -1,0 +1,97 @@
+# Docker ignore file
+# Exclude files from Docker build context
+
+# Git
+.git
+.gitignore
+.gitattributes
+
+# Qwen
+.qwen
+.qwenignore
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+.venv/
+.env
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.cover
+
+# Testing
+tests/
+test_*.py
+tox/
+.nox/
+
+# Documentation
+docs/
+*.md
+!README.md
+mkdocs.yml
+
+# Docker
+dockerfile/
+Dockerfile*
+docker-compose*.yml
+.nginx/
+
+# Kubernetes
+k8s/
+kubernetes/
+*.yaml
+!docker-compose.yml
+
+# CI/CD
+.github/
+.gitlab-ci.yml
+.travis.yml
+Jenkinsfile
+
+# Development
+*.log
+logs/
+*.bak
+*.tmp
+.secrets.baseline
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local configuration
+.env.local
+.env.*.local
+*.local
+
+# Database (SQLite)
+*.db
+*.sqlite
+*.sqlite3
+!test.db
+
+# Data files
+data/
+*.csv
+*.xlsx
+*.xls

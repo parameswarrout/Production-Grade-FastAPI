@@ -1,0 +1,36 @@
+# Development Dependencies
+# Install with: pip install -r requirements-dev.txt
+
+-r requirements.txt
+
+# Testing
+pytest==8.0.0
+pytest-cov==4.1.0
+pytest-asyncio==0.23.4
+pytest-mock==3.12.0
+fakeredis==2.21.0
+httpx==0.28.1
+
+# Code Quality
+black==24.1.1
+isort==5.13.2
+flake8==7.0.0
+flake8-bugbear==24.1.17
+flake8-comprehensions==3.14.0
+flake8-simplify==0.21.0
+mypy==1.8.0
+pre-commit==3.6.0
+
+# Type Stubs
+types-redis==4.6.0.20240106
+types-python-jose==3.3.4.20240106
+
+# Security Scanning
+bandit==1.7.7
+
+# Code Analysis
+ruff==0.1.14
+
+# Documentation
+mkdocs==1.5.3
+mkdocs-material==9.5.3

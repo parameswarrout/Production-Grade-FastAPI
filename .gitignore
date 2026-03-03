@@ -1,0 +1,70 @@
+# Environment variables
+.env
+.env.local
+.env.*.local
+.env.production
+.env.staging
+.env.development
+
+# Secrets
+.secrets
+.secrets.baseline
+*.pem
+*.key
+*.crt
+ssl/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+.venv/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Testing (test files should be committed, only ignore coverage artifacts)
+test.db
+*.cover
+
+# Logs
+*.log
+logs/
+
+# Database (SQLite)
+*.db
+*.sqlite
+*.sqlite3
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker
+docker-compose.override.yml
+
+# Data
+data/
+*.csv
+*.xlsx
+
+# Temporary files
+*.tmp
+*.bak
+tmp/
